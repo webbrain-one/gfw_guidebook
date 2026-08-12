@@ -1,3 +1,5 @@
+
+
 # GFW Bypass
 
 ## Guiding Book
@@ -22,7 +24,7 @@
 
 [TCP, UDP, HTTP & HTTPS](TCP,UDP,HTTP,HTTPS.md)
 
-[什么是Fake-IP](什么是Fake-IP)
+[什么是Fake-IP](什么是Fake-IP.md)
 
 ### Linux
 
